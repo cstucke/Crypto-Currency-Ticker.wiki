@@ -1,1 +1,1 @@
-Welcome to the Crypto-Currency-Ticker wiki!
+# Welcome to the Crypto-Currency-Ticker wiki!
