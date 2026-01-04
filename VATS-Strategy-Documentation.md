@@ -45,16 +45,6 @@ Where:
   σ (sigma) = Standard deviation of returns over lookback period
 ```
 
-**Algorithm:**
-1. Calculate rolling returns from price data
-2. Compute rolling mean (μ) and standard deviation (σ)
-3. Calculate VATS score = μ / σ (risk-adjusted trend strength)
-4. Generate signals based on threshold:
-   - `score > threshold` → BUY (strong uptrend)
-   - `score < -threshold` → SELL (strong downtrend)
-   - Otherwise → HOLD (weak/unclear trend)
-5. Optional volatility filter to avoid chaotic markets
-
 ### Why Use VATS?
 
 **Advantages:**
@@ -498,14 +488,6 @@ if len(klines) < strategy.lookback_period + 1:
 
 ### Performance
 
-**Processing Speed:**
-
-| Klines | Processing Time | Memory |
-|--------|----------------|--------|
-| 100 | ~15ms | ~12 KB |
-| 1,000 | ~60ms | ~120 KB |
-| 10,000 | ~600ms | ~1.2 MB |
-
 **Complexity:**
 
 - **Time:** O(n) where n = number of klines
@@ -631,3 +613,5 @@ Both measure "reward per unit of risk" - a fundamental principle in quantitative
 ### Educational Purpose
 
 This project is for **educational purposes only** as part of a university course on version control and collaborative development.
+
+This strategy does not account for transaction fees, slippage, latency, or position sizing and should not be used for live trading.
