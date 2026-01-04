@@ -2,8 +2,6 @@
 
 **Author:** Peushi Ariyawansa  
 **Branch:** Peushi  
-**Status:** Complete  
-**Performance:** 3.46% profit (7-day backtest) - Best performing strategy
 
 ---
 
