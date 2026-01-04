@@ -58,7 +58,7 @@ Price pumps 3%+ in one candle  →  SELL signal  →  Exit position
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Crypto-Currency-Ticker.git
+git clone https://github.com/cstucke/Crypto-Currency-Ticker.git
 cd Crypto-Currency-Ticker
 ```
 
