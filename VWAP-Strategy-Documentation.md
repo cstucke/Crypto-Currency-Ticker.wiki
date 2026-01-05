@@ -17,8 +17,6 @@
 
 ### What is (Rolling) VWAP?
 
-VWAP is calculated as:
-
 VWAP = (Σ(price × volume)) / (Σ(volume))
 
 where:
