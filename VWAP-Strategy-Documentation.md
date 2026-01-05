@@ -8,6 +8,7 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Quick Start](#quick-start)
+- [Troubleshooting](#troubleshooting)
 - [API Reference](#api-reference)
 - [Performance and Limitations](#performance-results)
 
@@ -107,3 +108,48 @@ print(f"Current VWAP:  {latest['vwap']}")
 print(f"Action: {'BUY' if latest['close'] > latest['vwap'] else 'SELL'}")
 ```
 
+## User Guide
+
+### For Beginners: Step-by-Step
+
+#### Step 1: What You Need
+
+- Computer (Windows/Mac/Linux)
+- Python 3.8+ installed
+- Internet connection
+- 30 minutes for setup
+
+#### Step 2: Run Your First Test
+
+After installation, run:
+```bash
+python main.py --strategy vwap --start-date "7 days ago UTC"
+```
+
+#### Step 3: Understanding the Results
+When you run the backtest, you will see an output like this:
+```
+Initial Capital: $10,000.00
+Final Capital:   $10,150.00
+Profit:          $150.00
+Profit Percentage: 1.50%
+VWAP Results:
+  BUY signals: 5
+  SELL signals: 4
+```
+
+### Tuning Parameters
+
+In this case, the tuning of parameters is quite simple. There is only one parameter that can be adjusted: the window (period).
+This can be adjusted in **main.py**, in the **STRATEGIES** dictionary:
+```python
+"vwap": {
+    "name": "Rolling VWAP",
+    "class": VWAPStrategy,
+    "params": {
+        "rolling_window": 20,  # <--- KEY PARAMETER
+    },
+},
+```
+
+## Troubleshooting
