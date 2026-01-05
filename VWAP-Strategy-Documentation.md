@@ -10,7 +10,7 @@
 - [Quick Start](#quick-start)
 - [Troubleshooting](#troubleshooting)
 - [API Reference](#api-reference)
-- [Performance and Limitations](#performance-results)
+- [Contributing Guide](#contributing-guide)
 
 ---
 
@@ -187,3 +187,19 @@ Key Output Columns:
 | vp | Typical Price * Volume |
 | vwap | The calculated Volume-Weighted Average Price |
 | positions | 1.0 (Buy), -1.0 (Sell), 0.0 (Hold) |
+
+## Contributing Guide
+
+1. **Create branch:**
+2. **Make changes**
+3. **Test thoroughly:**
+4. **Document changes:**
+5. **Commit and push:**
+
+## Important Disclaimers
+
+### Educational Purpose
+
+This project is for **educational purposes only** as part of a university course on version control and collaborative development.
+
+This strategy does not account for transaction fees, slippage, latency, or position sizing and should not be used for live trading.
