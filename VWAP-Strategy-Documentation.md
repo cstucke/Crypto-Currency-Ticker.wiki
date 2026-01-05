@@ -162,3 +162,8 @@ python main.py --strategy vwap --start-date "3 days ago UTC"
 
 ### "Flat Profit / No Trades"
 Cause: The market might be chopping exactly around the VWAP line. Solution: Increase the rolling_window to smooth out the noise (e.g., change 20 to 50).
+
+## API Reference
+
+**Class** : VWAPStrategy
+**File** : src/trading/vwap_strategy.py
