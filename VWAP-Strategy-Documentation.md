@@ -53,3 +53,24 @@ While VWAP may seem to be trivial, this simple average allows us to find signal 
 - High-volume assets (BTC, ETH). --> Our use case!!
 - Breakout confirmation strategies.
 - Determining the primary trend direction.
+
+## Quick Start
+
+### Installation
+```bash
+# 1. Clone repository
+git clone [https://github.com/your-repo/crypto-trading-bot.git](https://github.com/your-repo/crypto-trading-bot.git)
+cd crypto-trading-bot
+
+# 2. Create virtual environment
+python -m venv .venv
+
+# 3. Activate (Windows)
+.venv\Scripts\activate
+
+# 3. Activate (Mac/Linux)
+source .venv/bin/activate
+
+# 4. Install dependencies
+pip install -r requirements.txt
+```
