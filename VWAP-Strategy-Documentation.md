@@ -153,3 +153,12 @@ This can be adjusted in **main.py**, in the **STRATEGIES** dictionary:
 ```
 
 ## Troubleshooting
+
+### "IndexError: Window size exceeds data length"
+**Cause**: You requested a rolling window of 50, but only fetched 30 candles of data. Solution: Increase your start date in the CLI command.
+```bash
+python main.py --strategy vwap --start-date "3 days ago UTC"
+```
+
+### "Flat Profit / No Trades"
+Cause: The market might be chopping exactly around the VWAP line. Solution: Increase the rolling_window to smooth out the noise (e.g., change 20 to 50).
