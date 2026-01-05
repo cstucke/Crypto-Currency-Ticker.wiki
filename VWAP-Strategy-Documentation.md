@@ -74,3 +74,36 @@ source .venv/bin/activate
 # 4. Install dependencies
 pip install -r requirements.txt
 ```
+
+### Simple VWAP Test
+
+```bash
+# Test VWAP with default settings (1 week lookback)
+python main.py --strategy vwap --start-date "7 days ago UTC"
+
+# Test a specific trending period
+python main.py --strategy vwap --start-date "1 Jan 2024"
+```
+
+### Basic Code Overview
+```bash
+from src.trading.vwap_strategy import VWAPStrategy
+from src.api.binance_client import get_binance_client
+
+# Initialize with a 20-candle rolling window
+strategy = VWAPStrategy(rolling_window=20)
+
+# Get historical data
+client = get_binance_client()
+klines = client.get_historical_klines('BTCUSDT', '15m', '24 hours ago UTC')
+
+# Generate signals
+signals = strategy.generate_signals(klines)
+
+# Check the last signal
+latest = signals.iloc[-1]
+print(f"Current Price: {latest['close']}")
+print(f"Current VWAP:  {latest['vwap']}")
+print(f"Action: {'BUY' if latest['close'] > latest['vwap'] else 'SELL'}")
+```
+
