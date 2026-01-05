@@ -17,6 +17,14 @@
 
 ### What is (Rolling) VWAP?
 
+VWAP is calculated as:
+
+VWAP = (Σ(price × volume)) / (Σ(volume))
+
+where:
+- price is the transaction price
+- volume is the traded volume
+
 In simple terms, VWAP (Volume Weighted-Average Price) is the ratio of total traded value to the total traded volume over a period.
 This calculation is useful, as it allows one to understand at what price the market has actually been doing its trading.
 
