@@ -61,7 +61,7 @@ def generate_signals(self, klines):
     return df
 ```
 
-# RSI Strategy (Relative Strength Index)
+## 2.RSI Strategy (Relative Strength Index)
 
 The **RSI Strategy** is a **momentum-based oscillator strategy** used to detect **overbought** and **oversold** market conditions.  
 It evaluates the **speed and magnitude of recent price movements** to anticipate potential trend reversals.
