@@ -39,3 +39,17 @@ While VWAP may seem to be trivial, this simple average allows us to find signal 
 
 ### Why Use VWAP?
 
+**Advantages**  
+- Institutional standard: Used by whales and algorithms to determine "fair value."
+- Fakeout Filter: filters out price spikes that lack conviction (low volume).
+- Dynamic Support/Resistance: In strong trends, price often bounces off the VWAP line.
+- Crypto-Native: The "Rolling" logic solves the issue of crypto markets never closing.
+
+**Limitations**  
+- Lagging Indicator: Like all moving averages, it reacts after the move has started.
+- Sideways Markets: In a flat market, price will oscillate around VWAP, causing "whipsaw" (false buy/sell signals).
+
+**Best Use Cases**  
+- High-volume assets (BTC, ETH). --> Our use case!!
+- Breakout confirmation strategies.
+- Determining the primary trend direction.
