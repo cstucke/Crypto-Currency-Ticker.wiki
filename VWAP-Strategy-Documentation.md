@@ -165,5 +165,19 @@ Cause: The market might be chopping exactly around the VWAP line. Solution: Incr
 
 ## API Reference
 
-**Class** : VWAPStrategy
+**Class** : VWAPStrategy  
 **File** : src/trading/vwap_strategy.py
+
+### Constructor
+```python
+VWAPStrategy(window=20)
+```
+where:
+window (int): The number of periods (candles) used to calculate the average.
+
+### Methods
+
+#### generate_signals(klines)
+Returns a DataFrame with the calculated indicators.
+
+Key Output Columns: | Column | Description | | :--- | :--- | | typical_price | (High + Low + Close) / 3 | | vp | Typical Price * Volume | | vwap | The calculated Volume-Weighted Average Price | | positions | 1.0 (Buy), -1.0 (Sell), 0.0 (Hold) |
