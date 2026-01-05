@@ -180,4 +180,10 @@ window (int): The number of periods (candles) used to calculate the average.
 #### generate_signals(klines)
 Returns a DataFrame with the calculated indicators.
 
-Key Output Columns: | Column | Description | | :--- | :--- | | typical_price | (High + Low + Close) / 3 | | vp | Typical Price * Volume | | vwap | The calculated Volume-Weighted Average Price | | positions | 1.0 (Buy), -1.0 (Sell), 0.0 (Hold) |
+Key Output Columns:
+| Column | Description |
+| :--- | :--- |
+| typical_price | (High + Low + Close) / 3 |
+| vp | Typical Price * Volume |
+| vwap | The calculated Volume-Weighted Average Price |
+| positions | 1.0 (Buy), -1.0 (Sell), 0.0 (Hold) |
