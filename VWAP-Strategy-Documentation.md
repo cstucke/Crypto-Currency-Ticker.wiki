@@ -8,9 +8,8 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Quick Start](#quick-start)
-- [API Reference](#api-reference
+- [API Reference](#api-reference)
 - [Performance and Limitations](#performance-results)
-- [](#contributing-guide)
 
 ---
 
