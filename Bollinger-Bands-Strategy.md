@@ -32,11 +32,11 @@ These bands automatically expand and contract depending on market volatility.
 
 This strategy generates trading signals based on the relationship between the closing price and the Bollinger Bands:
 
-### 🟢 Buy Signal (`signal = 1`)
+#### Buy Signal (`signal = 1`)
 - Triggered when the closing price falls **below the lower band**
 - Interpreted as a potential **oversold** condition
 
-### 🔴 Sell Signal (`signal = -1`)
+#### Sell Signal (`signal = -1`)
 - Triggered when the closing price rises **above the upper band**
 - Interpreted as a potential **overbought** condition
 
