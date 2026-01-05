@@ -190,11 +190,11 @@ Key Output Columns:
 
 ## Contributing Guide
 
-1. **Create branch:**
-2. **Make changes**
-3. **Test thoroughly:**
-4. **Document changes:**
-5. **Commit and push:**
+1. **Create branch:** git checkout -b feature/vwap-optimization
+2. **Make changes** Adjust the math in src/trading/vwap_strategy.py
+3. **Test thoroughly:** Run backtests against known market conditions.
+4. **Document changes:** Update this Wiki.
+5. **Commit and push:** Submit a Pull Request.
 
 ## Important Disclaimers
 
