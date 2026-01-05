@@ -1,3 +1,3 @@
 # VWAP Strategy Documentation
-**Author:** [Charlie Stucke](https://github.com/cstucke) 
+**Author:** Charlie Stucke
 **Branch:** charlie
